@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FNAF 1 | Registro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="register-page">
+    <header class="topbar">
+        <a class="brand" href="{{ url_for('historia') }}">FNAF<span>01</span></a>
+        <nav aria-label="Navegación principal"><a href="{{ url_for('historia') }}">Volver a la historia</a></nav>
+    </header>
+
+    <main class="register-layout">
+        <section class="register-aside">
+            <p class="eyebrow">Archivo de visitantes</p>
+            <h1>Deja tu nombre<br><em>en la noche.</em></h1>
+            <p>Regístrate para guardar tu lugar entre quienes se atreven a mirar las cámaras después de medianoche.</p>
+            <div class="warning-note"><span>!</span><p>La pizzería no se hace responsable por sonidos extraños durante el turno.</p></div>
+        </section>
+
+        <section class="form-panel">
+            <div class="panel-heading"><p class="eyebrow">Registro de seguridad</p><h2>Tus datos</h2><p>Los campos marcados con * son obligatorios.</p></div>
+            <form id="registroForm" class="form-registro">
+                <div class="form-row"><div class="form-group"><label for="nombre">Nombre completo *</label><input type="text" id="nombre" name="nombre" required placeholder="Tu nombre"></div><div class="form-group"><label for="fecha_nacimiento">Fecha de nacimiento *</label><input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required></div></div>
+                <div class="form-group"><label for="email">Correo electrónico *</label><input type="email" id="email" name="email" required placeholder="tu@correo.com"></div>
+                <div class="form-row"><div class="form-group"><label for="numero">Teléfono *</label><input type="tel" id="numero" name="numero" required placeholder="+34 600 000 000"></div><div class="form-group"><label for="pais">País</label><input type="text" id="pais" name="pais" placeholder="Tu país"></div></div>
+                <div class="form-group"><label for="ciudad">Ciudad</label><input type="text" id="ciudad" name="ciudad" placeholder="Tu ciudad"></div>
+                <label class="terms"><input type="checkbox" id="terminos" required><span>Acepto quedar registrado en el archivo de la pizzería. *</span></label>
+                <button type="submit" class="button button-red submit-button">Confirmar registro</button>
+                <div id="mensaje" class="mensaje" hidden></div>
+            </form>
+            <div class="social-divider"><span>o continúa con</span></div>
+            <div class="social-buttons"><button type="button" data-provider="Google">G <span>Google</span></button><button type="button" data-provider="Apple">● <span>Apple</span></button><button type="button" data-provider="Facebook">f <span>Facebook</span></button></div>
+            <p class="social-note">Los accesos sociales requieren configurar OAuth con cada proveedor.</p>
+        </section>
+    </main>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

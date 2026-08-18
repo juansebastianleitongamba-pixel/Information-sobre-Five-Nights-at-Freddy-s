@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Historia, personajes y secretos de Five Nights at Freddy's 1.">
+    <title>FNAF 1 | La historia</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="{{ url_for('historia') }}">FNAF<span>01</span></a>
+        <nav aria-label="Navegación principal">
+            <a class="active" href="{{ url_for('historia') }}">Historia</a>
+            <a class="nav-cta" href="{{ url_for('registro') }}">Registrarme</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="story-hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Cinco noches. Una verdad enterrada.</p>
+                <h1>Five Nights<br><em>at Freddy's</em></h1>
+                <p class="hero-lead">Entra en la primera pizzería. Vigila las cámaras, administra la energía y descubre por qué las sonrisas de los animatrónicos desaparecen cuando cae la noche.</p>
+                <a class="button button-red" href="#historia">Leer la historia</a>
+            </div>
+            <div class="hero-mark" aria-label="Silueta de Freddy Fazbear">☻</div>
+        </section>
+
+        <section class="content-section" id="historia">
+            <div class="section-intro">
+                <p class="eyebrow">El turno de noche</p>
+                <h2>Un trabajo sencillo.<br><em>Una noche imposible.</em></h2>
+            </div>
+            <div class="story-text">
+                <p>Freddy Fazbear's Pizza es un restaurante familiar famoso por sus animatrónicos musicales. Al cerrar las puertas, la programación de las mascotas cambia: caminan por el edificio y buscan llegar a la oficina de seguridad.</p>
+                <p>El nuevo vigilante nocturno, Mike Schmidt, recibe llamadas de un empleado que le explica las reglas. Las puertas consumen energía, las cámaras solo muestran fragmentos del local y ningún rincón permanece seguro durante mucho tiempo.</p>
+                <p>Para sobrevivir de medianoche a las seis de la mañana, Mike debe observar los movimientos de Freddy, Bonnie, Chica y Foxy. Cada noche son más agresivos y el margen de error se vuelve más pequeño.</p>
+            </div>
+        </section>
+
+        <section class="content-section evidence-section">
+            <div class="section-intro">
+                <p class="eyebrow">Los habitantes</p>
+                <h2>Ellos son<br><em>la amenaza.</em></h2>
+            </div>
+            <div class="character-grid">
+                <article class="character-card freddy"><span class="number">01</span><h3>Freddy Fazbear</h3><p>El líder del escenario. Se mueve cuando las cámaras dejan de mirarlo y se acerca en silencio cuando la energía se agota.</p></article>
+                <article class="character-card bonnie"><span class="number">02</span><h3>Bonnie</h3><p>El conejo morado es uno de los primeros en abandonar el escenario. Su ruta por el lado izquierdo obliga a vigilar la puerta con cuidado.</p></article>
+                <article class="character-card chica"><span class="number">03</span><h3>Chica</h3><p>La gallina amarilla recorre el lado derecho. Su presencia en la cocina se reconoce por los ruidos metálicos que llegan desde la oscuridad.</p></article>
+                <article class="character-card foxy"><span class="number">04</span><h3>Foxy</h3><p>El pirata de Pirate Cove no sigue el mismo patrón. Si se descuida su cortina, corre por el pasillo directo hacia la oficina.</p></article>
+            </div>
+        </section>
+
+        <section class="timeline-section">
+            <p class="eyebrow">Lo que ocurrió</p>
+            <h2>Las pistas de la pizzería</h2>
+            <div class="timeline">
+                <article><span>01</span><div><h3>El rumor</h3><p>Los clientes comenzaron a hablar de niños desaparecidos y de un olor extraño dentro de los trajes.</p></div></article>
+                <article><span>02</span><div><h3>El incidente</h3><p>Los animatrónicos fueron relacionados con un accidente ocurrido durante el día. La empresa intentó ocultar la verdad.</p></div></article>
+                <article><span>03</span><div><h3>El culpable</h3><p>Las pistas apuntan a William Afton, un hombre vinculado al restaurante y a los trajes amarillos que ya nadie quiere mencionar.</p></div></article>
+                <article><span>04</span><div><h3>La última noche</h3><p>Mike resiste hasta el final del turno, pero la pizzería no ofrece respuestas fáciles: solo cámaras vacías y una nueva amenaza esperando.</p></div></article>
+            </div>
+        </section>
+
+        <section class="final-call">
+            <p class="eyebrow">No mires hacia otro lado</p>
+            <h2>¿Te atreves a entrar?</h2>
+            <a class="button button-red" href="{{ url_for('registro') }}">Crear mi registro</a>
+        </section>
+    </main>
+
+    <footer>FNAF 01 / Archivo de la primera noche</footer>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
